@@ -1,10 +1,10 @@
-# 🛒 Sistema de Gestión de Tienda E-commerce (CLI en Java)
+ Sistema de Gestión de Tienda E-commerce (CLI en Java)
 
 Aplicación interactiva desarrollada en **Java** basada en una interfaz de línea de comandos (CLI), diseñada para demostrar buenas prácticas de programación, arquitectura modular y los pilares fundamentales de la **Programación Orientada a Objetos (POO)**.
 
 ---
 
-## 🚀 Características Principales
+Características Principales
 
 - **Modelado con POO:** Uso avanzado de herencia, polimorfismo y clases abstractas para gestionar distintos tipos de productos.
 - **Gestión Dinámica de Inventario:** Permite agregar nuevos productos al sistema, listar el catálogo actual y modificar existencias de stock en tiempo real.
@@ -13,7 +13,7 @@ Aplicación interactiva desarrollada en **Java** basada en una interfaz de líne
 
 ---
 
-## 🛠️ Tecnologías y Arquitectura
+ Tecnologías y Arquitectura
 
 - **Lenguaje:** Java 
 - **Estructura de Datos:** `ArrayList` para almacenamiento en memoria.
